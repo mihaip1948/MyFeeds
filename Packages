@@ -1,0 +1,754 @@
+Package: enigma2-plugin-extensions-ajpanel
+Version: v10.8.6
+Description: Enigma2 Tools
+Maintainer: AMAJamry - https://github.com/AMAJamry/AJPanel
+Architecture: all
+Priority: optional
+Section: base
+Homepage: https://github.com/AMAJamry/AJPanel
+Recommends: xz (>= 5), zip, p7zip, unrar, bzip2, ffmpeg, python-requests | python3-requests, python-imaging | python3-pillow, ar (>= 2) | enigma2-plugin-extensions-opkg-tools | binutils
+Filename: enigma2-plugin-extensions-ajpanel_v10.8.6_all_no_restart.ipk
+Size: 541646
+MD5Sum: c141d57c8c765f165489efa6f4a7ca61
+SHA256sum: 088a7f1eb7d7e6fbb85e936f39e516dfc32daac3e0396fef7cad7d2e5b924c0d
+
+Package: enigma2-plugin-extensions-bitrate
+Version: V1.0-git51+7c278db0+7c278db83a-r0
+Description: enigma2-plugin-extensions-bitrate version git-r0
+ Bitrate
+Section: base
+Priority: optional
+Maintainer: OpenBh
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-extensions-bitrate
+Homepage: https://www.openbh.net
+Depends: libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), python3-core
+Source: enigma2-plugin-extensions-bitrate.bb
+Filename: enigma2-plugin-extensions-bitrate_V1.0-git51+7c278db0+7c278db83a-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 31142
+MD5Sum: 26618f0c39de2e0456ed1b7ed87008fe
+SHA256sum: d1f314077d9241cbddcc95c179a8056e136744f86e464c7cc14163e0b2f5621f
+
+Package: enigma2-plugin-extensions-dgradio
+Version: 0.2-r50
+Architecture: all
+Maintainer: DG Labs <dorinelu>
+Section: extra
+Priority: optional
+Provides: enigma2-plugin-extensions-dgradioro
+Replaces: enigma2-plugin-extensions-dgradioro
+Conflicts: enigma2-plugin-extensions-dgradioro
+Description: DG Radio - Internet Radio, the Winamp way. Multi-country stations, album art, live track info, and weather. OAWeather is optional for weather icons.
+Filename: enigma2-plugin-extensions-dgradio_0.2-r50_all.ipk
+Size: 642546
+MD5Sum: 3475a0a41255e26a84aff2b364a87e28
+SHA256sum: 747e4ca199e9161b136dccc76693dcef2b9e5d6f96329997acb2efd37244925b
+
+Package: enigma2-plugin-extensions-hasbahca
+Version: 2.3
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: lululla
+Description: HasBahCa by Lululla
+Source: /
+Homepage: linuxsat-support forum
+OE: 2.0 - 2.2 - 2.5 -2.6
+License: *
+Filename: enigma2-plugin-extensions-hasbahca_2.3_all.ipk
+Size: 9758706
+MD5Sum: 2dd28b2e881ea3d2237a210c210c7e07
+SHA256sum: e11ee6851795e12f5e8df0b0c974e3dd94951994e595c2a58e94823a26bd03f7
+
+Package: enigma2-plugin-extensions-oaweather
+Version: 2.4-git161+4afd6750+4afd675e1d-r0
+Description: OAWeather Converter and Renderer to display Weather in Skin.
+ OAWeather Converter and Renderer to display Weather in Skin..
+Section: extra
+Priority: optional
+Maintainer: jbleyel
+License: GPL-3.0-only
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-extensions-oaweather
+Homepage: https://www.openbh.net
+Depends: enigma2-tools-weatherinfo
+Source: enigma2-plugin-extensions-oaweather.bb
+Filename: enigma2-plugin-extensions-oaweather_2.4-git161+4afd6750+4afd675e1d-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 1312188
+MD5Sum: b1ece825fcd0f2e887ca57407d523fa9
+SHA256sum: 58efebc045d3279c6234b769fa09ad9e238475704a931934e140f1dbe371e669
+
+Package: enigma2-plugin-extensions-pluto
+Version: 1.0+git123+44da6540+44da654055-r0
+Description: enigma2-plugin-extensions-pluto version 1.0+git-r0
+ PlutoTV plugin for enigma2
+Section: base
+Priority: optional
+Maintainer: OpenBh
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugin-extensions-pluto
+Homepage: https://www.openbh.net
+Depends: python3-core, python3-requests
+Source: enigma2-plugin-extensions-pluto.bb
+Filename: enigma2-plugin-extensions-pluto_1.0+git123+44da6540+44da654055-r0_all.ipk
+Size: 168666
+MD5Sum: 6c6ace8888f5e7161725b98f894cc539
+SHA256sum: 0332bbeb14cc3c2f3305cc4ed201ab1c3ded7cc0dcacb204743bc0a936d7e7b5
+
+Package: enigma2-plugin-extensions-radioteca
+Version: 2.4
+Description: Radioteca - oltre 50.000 radio dal mondo con copertine e notizie sul brano in onda
+ Ricerca per nome, genere e paese, preferiti da riordinare, radio fissate in Home, radio aggiunte da
+ indirizzo web, schermata "In onda" a tutto schermo con spettro animato (anche come salvaschermo).
+Section: multimedia
+Priority: optional
+Maintainer: Radioteca
+License: GPLv2 (codice) / SIL OFL 1.1 (carattere Poppins)
+Architecture: all
+Homepage: https://www.radio-browser.info
+Source: locale
+Filename: enigma2-plugin-extensions-radioteca_2.4_all.ipk
+Size: 2321482
+MD5Sum: d8ebb97707dc73c1b2278f9431aeab28
+SHA256sum: da76ad26d641276341a8901574086ba6ed24639206e5a94d26c09a21d2166534
+
+Package: enigma2-plugin-extensions-tivimatee2
+Version: 1.0.33-r142
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: opesboy
+Replaces: enigma2-plugin-extensions-tivimatee2-py27
+Recommends: python3-pillow, python3-sqlite3, python3-requests, python3-six, python3-beautifulsoup4
+Description: TiviMate E2 1.0.33-r142 - one package for Python 3 and Python 2.7 Enigma2 images
+Filename: enigma2-plugin-extensions-tivimatee2_1.0.33_all.ipk
+Size: 19377296
+MD5Sum: 95d9c5b021bf2e8607dc7d445cd188ff
+SHA256sum: 44964a764ddff739f4ed552cb8a0a82870eac6cdbb388af0c1281ed3f01ab062
+
+Package: enigma2-plugin-extensions-vavoo
+Version: 1.88
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: Lululla
+Description: Vavoo stream online
+Source: enigma2-plugin-extensions-vavoo
+Homepage: corvoboys.org
+OE: enigma2-plugin-extensions-vavoo
+License: gpl-3.0
+Filename: enigma2-plugin-extensions-vavoo_1.88_all.ipk
+Size: 10485078
+MD5Sum: 0b74dc8d8a8807816a5a13cb9560b62a
+SHA256sum: 0a796f9764dc765e8317f0f5f4ec45f09a978aa87e94f7d4cdb629d568409994
+
+Package: enigma2-plugin-extensions-weatherplugin
+Version: V1.0-git131+cb2a2ea0+cb2a2eafd4-r0
+Description: enigma2-plugin-extensions-weatherplugin version git-r0
+ E2 Weather Plugin
+Section: base
+Priority: optional
+Maintainer: OpenViX
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-extensions-weatherplugin
+Homepage: https://www.world-of-satellite.com
+Depends: python3-core, python3-twisted-web
+Source: enigma2-plugin-extensions-weatherplugin.bb
+Filename: enigma2-plugin-extensions-weatherplugin_V1.0-git131+cb2a2ea0+cb2a2eafd4-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 75440
+MD5Sum: d05f3b83f6794705ad9bd3b4b25f250e
+SHA256sum: b3320f7a9448d65e3f8584a0ac8d1d2c82d95a68d695658122e8a02baf85fa44
+
+Package: enigma2-plugin-extensions-xstreamity
+Version: 5.72-20261024-git646+49292c30+49292c3429-r1
+Description: IPTV Xtream Codes playlists player by KiddaC
+ IPTV Xtream Codes playlists player by KiddaC.
+Section: base
+Priority: optional
+Maintainer: kiddac
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-xstreamity
+Homepage: https://www.linuxsat-support.com
+Depends: python3-multiprocessing, python3-pillow, python3-requests
+Source: enigma2-plugin-extensions-xstreamity.bb
+Filename: enigma2-plugin-extensions-xstreamity_5.72-20261024-git646+49292c30+49292c3429-r1_all.ipk
+Size: 8846532
+MD5Sum: 74f3a9261b201d9f4c643a9652a53286
+SHA256sum: 9eb6e00088d2f4d1651fc6402ef31cd653348854af63aeae2ceea352496c89d7
+
+Package: enigma2-plugin-extensions-youtube
+Version: git1296+15a7fba0+15a7fba89b-r0
+Description: extensions-youtube
+ extensions-youtube
+Section: base
+Priority: optional
+Maintainer: Taapat
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-extensions-youtube
+Homepage: https://www.openbh.net
+Depends: enigma2, python3-core, python3-datetime, python3-email, python3-io, python3-json
+Source: enigma2-plugin-extensions-youtube.bb
+Filename: enigma2-plugin-extensions-youtube_git1296+15a7fba0+15a7fba89b-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 180736
+MD5Sum: c673d1f65a29cd0b70269c2a6eec1887
+SHA256sum: 7a358e7d9007559db48b93afdec0569c6e1605f030500ac56358606ad7d3f081
+
+Package: enigma2-plugin-skincomponents-weathercomponent
+Version: V1.0-git1+f924b650+f924b6566a-r0
+Description: Plugin to handle the MSNWeather Converter and Renderer for displaying MSN-Weather in Skin
+ Plugin to handle the MSNWeather Converter and Renderer for displaying
+ MSN-Weather in Skin.
+Section: base
+Priority: optional
+Maintainer: community
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-skincomponents-weathercomponent
+Homepage: https://www.world-of-satellite.com
+Depends: enigma2-plugin-extensions-weatherplugin, enigma2-plugin-skincomponents-weathercomponent
+Source: enigma2-plugin-skincomponents-weathercomponent.bb
+Filename: enigma2-plugin-skincomponents-weathercomponent_V1.0-git1+f924b650+f924b6566a-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 9572
+MD5Sum: 579646c9b9200ae0192f171dc4745451
+SHA256sum: 609cf72277434fe5a19c3597df9411fd8dde21b463142d847bfca440ab9206bf
+
+Package: enigma2-plugin-skins-aglare-fhd
+Version: 8.5
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-aglare-fhd
+Depends: enigma2-plugin-extensions-bitrate, enigma2-plugin-extensions-oaweather, enigma2-plugin-extensions-weatherplugin, enigma2-plugin-skincomponents-weathercomponent, enigma2-plugin-systemplugins-weathercomponenthandler, python3-beautifulsoup4, python3-json, python3-requests, gettext
+Source: enigma2-plugin-skins-aglare-fhd.bb
+Homepage: 
+OE: enigma2-plugin-skins-aglare-fhd
+License: GPLv2+
+Filename: enigma2-plugin-skins-aglare-fhd_8.5_all.ipk
+Size: 11210184
+MD5Sum: 67f23166095bc9c1baf52145f73e28c8
+SHA256sum: cd4892173728f23a4a8d0bd34c610676b8e4e4c37fc30c6e7a80666a7afc6fcc
+
+Package: enigma2-plugin-skins-copper-fhd
+Version: 2.3
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-copper-fhd
+Source: enigma2-plugin-skins-copper-fhd.bb
+Depends: enigma2-plugin-extensions-oaweather
+Homepage: 
+OE: enigma2-plugin-skins-copper-fhd
+License: GPLv2+
+Filename: enigma2-plugin-skins-copper-fhd_2.3_all.ipk
+Size: 7195942
+MD5Sum: b1f70047ff10c4c52370735502755ac1
+SHA256sum: e37b8e62330a1bc8d9dea92d1b1d32440d238a3ed39df3256c36932dbf6edca7
+
+Package: enigma2-plugin-skins-e2-darkos
+Version: 1.1+git302+4493c9a0+4493c9a023-r0
+Description: enigma2-plugin-skins-e2-darkos version 1.1+git-r0
+ E2-DarkOS is a modern graphic skin by DimitarCC
+Section: base
+Priority: optional
+Maintainer: DimitarCC
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugin-skins-e2-darkos
+Homepage: https://www.openbh.net
+Recommends: enigma2-boxlogos
+Source: enigma2-plugin-skins-e2-darkos.bb
+Filename: enigma2-plugin-skins-e2-darkos_1.1+git302+4493c9a0+4493c9a023-r0_all.ipk
+Size: 3316388
+MD5Sum: c69c36bc9d98fcb0218b85a711b4d674
+SHA256sum: a975dd794e2ec455918c651c8d072c8c81222039123cd120d98d3f7d9d9097d9
+
+Package: enigma2-plugin-skins-mxslimlinenp
+Version: 3.0+git536+45633750+4563375c5c-r3
+Description: Enigma2 Skin MX_Slim-Line_NP
+ Enigma2 Skin MX_Slim-Line_NP.
+Section: base
+Priority: required
+Maintainer: OpenBh Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-skins-mxslimlinenp
+Homepage: https://www.openbh.net
+Source: enigma2-plugin-skins-mxslimlinenp.bb
+Filename: enigma2-plugin-skins-mxslimlinenp_3.0+git536+45633750+4563375c5c-r3_all.ipk
+Size: 2230548
+MD5Sum: 15662a39ac66107695f4649d83f64c8d
+SHA256sum: c39e8109b942308d8c3889f1644655482ce49043847dddc8671b4ceed2213397
+
+Package: enigma2-plugin-skins-openvix-magic-fhd
+Version: 6.0+git4240+e0746840+e074684c30-r7
+Description: Enigma2 Skin Pack: magic-fhd
+ 1080 skin for OpenViX
+Section: base
+Priority: optional
+Maintainer: openvix
+License: LicenseRef-Proprietary
+Architecture: h9se
+OE: enigma2-skins-openvix
+Homepage: https://www.openbh.net
+Depends: enigma2
+Source: enigma2-skins-openvix.bb
+Filename: enigma2-plugin-skins-openvix-magic-fhd_6.0+git4240+e0746840+e074684c30-r7_h9se.ipk
+Size: 1380106
+MD5Sum: 071a5d3104c432de2909696b409de88b
+SHA256sum: 1d194c4ff6bdfcafd2b332339c43dfbf9b1c1bd2a7406f25302c11f8948c141a
+
+Package: enigma2-plugin-skins-openvix-pli-hd-night
+Version: 6.0+git4240+e0746840+e074684c30-r7
+Description: Enigma2 Skin Pack: pli-hd-night
+ 720 skin for OpenViX
+Section: base
+Priority: optional
+Maintainer: openvix
+License: LicenseRef-Proprietary
+Architecture: h9se
+OE: enigma2-skins-openvix
+Homepage: https://www.openbh.net
+Depends: enigma2
+Source: enigma2-skins-openvix.bb
+Filename: enigma2-plugin-skins-openvix-pli-hd-night_6.0+git4240+e0746840+e074684c30-r7_h9se.ipk
+Size: 345470
+MD5Sum: e39d17b1cdf19951480ec1f95179c71b
+SHA256sum: 00f2c5ced2c84cf812d335957c8aefdefd691f13b6c3842d524d8f6f7e7bbb7e
+
+Package: enigma2-plugin-skins-openvix-simple-ten-eighty
+Version: 6.0+git4240+e0746840+e074684c30-r7
+Description: Enigma2 Skin Pack: simple-ten-eighty
+ Enigma2 Skin Pack: simple-ten-eighty
+Section: base
+Priority: optional
+Maintainer: openvix
+License: LicenseRef-Proprietary
+Architecture: h9se
+OE: enigma2-skins-openvix
+Homepage: https://www.openbh.net
+Depends: enigma2
+Source: enigma2-skins-openvix.bb
+Filename: enigma2-plugin-skins-openvix-simple-ten-eighty_6.0+git4240+e0746840+e074684c30-r7_h9se.ipk
+Size: 1073042
+MD5Sum: 68c203921d2bb836f88445d331602ff5
+SHA256sum: 7912f945e7a407701c10cceebdb0f2132b8d6623ea6bfaf4c0a865971f8f1b86
+
+Package: enigma2-plugin-skins-pd1loi-hd-night
+Version: 2.6.1+git625+3dbc1500+3dbc15016f-r0
+Description: enigma2-plugin-skins-pd1loi-hd-night version 2.6.1+git-r0
+ PD1LOI HD night
+Section: base
+Priority: optional
+Maintainer: pd1loi1
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugin-skins-pd1loi-hd-night
+Source: enigma2-plugin-skins-pd1loi-hd-night.bb
+Filename: enigma2-plugin-skins-pd1loi-hd-night_2.6.1+git625+3dbc1500+3dbc15016f-r0_all.ipk
+Size: 5192036
+MD5Sum: 6b040ceb2332dfec244a27b0700fe305
+SHA256sum: 90fcb7d3652783f82b7aecae5311713fac6bd2ad2533aeba2bfd76d74965ed5b
+
+Package: enigma2-plugin-skins-premium-fhd-blue
+Version: 2.5
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-premium-fhd-blue
+Source: enigma2-plugin-skins-premium-fhd-blue.bb
+Homepage: 
+OE: enigma2-plugin-skins-premium-fhd-blue
+License: GPLv2+
+Filename: enigma2-plugin-skins-premium-fhd-blue_2.5_all.ipk
+Size: 14474794
+MD5Sum: 9f2e990fe325d7d7315ccc04b63f0f02
+SHA256sum: 4e15b15c7208f9400ab56bbee7c459ccbc43116edb5f6948a8873cfd2f2733e2
+
+Package: enigma2-plugin-softcams-ncam
+Version: 1.30+git10902+259930c0+259930c27d-r1
+Description: NCam 1.30+git10902+259930c0+259930c27d (IPv6/IPv4 Dual-Stack support)
+ NCam Open Source Softcam
+ - latest git revision
+ - IPv6 support
+ This version can connect to servers using IPv6 and/or IPv4.
+Section: base
+Priority: optional
+Maintainer: Raed - fairbird
+License: GPL-3.0-only
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-softcams-ncam
+Homepage: https://www.openbh.net
+Depends: libc6 (>= 2.44+git0+34106fee69), libcrypto4 (>= 4.1.0), libdvbcsa1 (>= 1.1.0+git64+b84e7900+b84e790a94), libssl4 (>= 4.1.0), libusb1, softcam-support
+Provides: ncam
+Replaces: ncam-ipv4
+Conflicts: ncam-ipv4
+Source: enigma2-plugin-softcams-ncam.bb
+Filename: enigma2-plugin-softcams-ncam_1.30+git10902+259930c0+259930c27d-r1_cortexa15hf-neon-vfpv4.ipk
+Size: 866876
+MD5Sum: 06a82ace8af101f805b0e004fef6ac76
+SHA256sum: 107418922febdfb9a84a0c2b7e755c7e0fb671d23788ae31b34041f31b57384e
+
+Package: enigma2-plugin-softcams-oscam-emu
+Version: 11966-git11077+ad7588c0+ad7588c6dd-r5
+Description: OSCam-emu 11966-git11077+ad7588c0+ad7588c6dd (IPv6/IPv4 Dual-Stack support)
+ OSCam Open Source Softcam
+ - with emu support
+ - IPv6 support
+ This version can connect to servers using IPv6 and/or IPv4.
+Section: base
+Priority: optional
+Maintainer: oscam-emu
+License: GPL-3.0-only
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-softcams-oscam-emu
+Homepage: https://www.openbh.net
+Depends: libc6 (>= 2.44+git0+34106fee69), libcrypto4 (>= 4.1.0), libdvbcsa1 (>= 1.1.0+git64+b84e7900+b84e790a94), libssl4 (>= 4.1.0), libusb-1.0-0 (>= 1.0.30), softcam-support
+Provides: enigma2-plugin-softcams-oscam-openvix-emu, oscam-emu
+Replaces: enigma2-plugin-softcams-oscam-openvix-emu, oscam-emu-ipv4
+Conflicts: enigma2-plugin-softcams-oscam-openvix-emu, oscam-emu-ipv4
+Source: enigma2-plugin-softcams-oscam-emu.bb
+Filename: enigma2-plugin-softcams-oscam-emu_11966-git11077+ad7588c0+ad7588c6dd-r5_cortexa15hf-neon-vfpv4.ipk
+Size: 805510
+MD5Sum: 507e72c149e043f0c66c3a61bbabc38c
+SHA256sum: 011e14c9e8af297d690935958ab6bcdeab43e013810f7730ef5ea5ce089da05f
+
+Package: enigma2-plugin-systemplugins-weathercomponenthandler
+Version: V1.1-git10+da9f2050+da9f205746-r0
+Description: enigma2-plugin-systemplugins-weathercomponenthandler version git-r0
+ Plugin to handle the MSNWeather Converter and Renderer for displaying
+ MSN-Weather in Skin
+Section: base
+Priority: optional
+Maintainer: OpenViX
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-systemplugins-weathercomponenthandler
+Homepage: https://www.world-of-satellite.com
+Depends: enigma2-plugin-extensions-weatherplugin, enigma2-plugin-skincomponents-weathercomponent, python3-core
+Source: enigma2-plugin-systemplugins-weathercomponenthandler.bb
+Filename: enigma2-plugin-systemplugins-weathercomponenthandler_V1.1-git10+da9f2050+da9f205746-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 1688
+MD5Sum: 9538894e621a3ce3d9022fb3db7f55c1
+SHA256sum: 3c432ea7124aa38f3e8f7f00f29723cb1ae75740161824af4f016c178a38853d
+
+Package: enigma2-plugin-systemplugins-xmlupdate
+Version: 6.8
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: oe-alliance team
+Description: systemplugins-xmlupdate
+Source: 
+Filename: enigma2-plugin-systemplugins-xmlupdate_6.8_all.ipk
+Size: 17246
+MD5Sum: 68e07a68ee7e40af7505ac0d435f69ce
+SHA256sum: 8beaa66427845a4b081dc0b0c3c74e9e74fe80bf76336d9a4e60b80a11433f87
+
+Package: enigma2-skins-openvix
+Version: 6.0+git4240+e0746840+e074684c30-r7
+Description: Custom Skins for Enigma2
+ Custom Skins for Enigma2.
+Section: base
+Priority: optional
+Maintainer: openvix
+License: LicenseRef-Proprietary
+Architecture: h9se
+OE: enigma2-skins-openvix
+Homepage: https://www.openbh.net
+Source: enigma2-skins-openvix.bb
+Filename: enigma2-skins-openvix_6.0+git4240+e0746840+e074684c30-r7_h9se.ipk
+Size: 528
+MD5Sum: 472da3dea36fff9e4c5d8ee5ed77ad6c
+SHA256sum: 3c549e5a167a8199a6e95148e5bf9b57f00be1053f8f99ae33047aaea185717b
+
+Package: enigma2-tools-weatherinfo
+Version: 1.0+git99+110adaf0+110adaf685-r0
+Description: get weather forecasts from MSN-Weather and/or OpenWeatherMap (OWM)
+ get weather forecasts from MSN-Weather and/or OpenWeatherMap (OWM).
+Section: base
+Priority: required
+Maintainer: Mr.Servo and jbleyel
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-tools-weatherinfo
+Homepage: https://www.world-of-satellite.com
+Source: enigma2-tools-weatherinfo.bb
+Filename: enigma2-tools-weatherinfo_1.0+git99+110adaf0+110adaf685-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 33306
+MD5Sum: d17586dd2a69344ada3ba669f4db7924
+SHA256sum: 715aac1ff3a86afdaf6532a9b5d451699becad911cbcd9792f04d76bd88a66cb
+
+Package: gettext
+Version: 1.0-r0
+Description: Utilities and libraries for producing multi-lingual messages
+ GNU gettext is a set of tools that provides a framework to help other
+ programs produce multi-lingual messages. These tools include a set of
+ conventions about how programs should be written to support message
+ catalogs, a directory and file naming organization for the message
+ catalogs themselves, a runtime library supporting the retrieval of
+ translated messages, and a few stand-alone programs to massage in various
+ ways the sets of translatable and already translated strings.
+Section: libs
+Priority: optional
+Maintainer: OpenBh
+License: GPL-3.0-or-later AND LGPL-2.1-or-later  
+Architecture: cortexa15hf-neon-vfpv4
+OE: gettext
+Homepage: http://www.gnu.org/software/gettext/gettext.html
+Depends: libc6 (>= 2.44+git0+5c479454d1), libgettextlib (>= 1.0), libgettextsrc (>= 1.0), libglib-2.0-0 (>= 2.88.3), libxml2 (>= 2.15.4)
+Conflicts: proxy-libintl
+Source: gettext_1.0.bb
+Filename: gettext_1.0-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 2544062
+MD5Sum: e0235de9cf723f247c81885a6d8d0e87
+SHA256sum: 74938f8ad5cbbd1d62119ec28918e2bebb6d838a2ab3d1fb4ec9c54fc22de0cf
+
+Package: libcrypto4
+Version: 4.1.0-r0
+Description: Secure Socket Layer
+ Secure Socket Layer (SSL) binary and related cryptographic tools.
+Section: libs/network
+Priority: optional
+Maintainer: OpenBh
+License: Apache-2.0
+Architecture: cortexa15hf-neon-vfpv4
+OE: openssl
+Homepage: http://www.openssl.org/
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Recommends: openssl-conf, openssl-ossl-module-legacy
+Provides: libcrypto
+Source: openssl_4.0.3.bb
+Filename: libcrypto4_4.1.0-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 1695240
+MD5Sum: 8be69ae748aec05df87c04c1c1b7ab2e
+SHA256sum: f571225ad7e59db4ad0cbdab891ae0d5483793e78aebc2cde9f5b463d66f173d
+
+Package: libdvbcsa1
+Version: 1.1.0+git64+b84e7900+b84e790a94-r0
+Description: Open implementation of the DVB Common Scrambling Algorithm, encrypt and decrypt 
+ Open implementation of the DVB Common Scrambling Algorithm, encrypt and
+ decrypt .
+Section: libs/multimedia
+Priority: optional
+Maintainer: OpenBh
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: libdvbcsa
+Homepage: https://www.openbh.net
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Provides: libdvbcsa
+Source: libdvbcsa_git.bb
+Filename: libdvbcsa1_1.1.0+git64+b84e7900+b84e790a94-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 37180
+MD5Sum: 69bb3d94951ad6ba191303d5aaa5b4ff
+SHA256sum: 567ad7cf49ea0ff3269e3409875dd8f8e248b1678d59152d5ed5496bd40942da
+
+Package: libgettextlib
+Version: 1.0-r0
+Description: Utilities and libraries for producing multi-lingual messages
+ GNU gettext is a set of tools that provides a framework to help other
+ programs produce multi-lingual messages. These tools include a set of
+ conventions about how programs should be written to support message
+ catalogs, a directory and file naming organization for the message
+ catalogs themselves, a runtime library supporting the retrieval of
+ translated messages, and a few stand-alone programs to massage in various
+ ways the sets of translatable and already translated strings.
+Section: libs
+Priority: optional
+Maintainer: OpenBh
+License: GPL-3.0-or-later AND LGPL-2.1-or-later  
+Architecture: cortexa15hf-neon-vfpv4
+OE: gettext
+Homepage: http://www.gnu.org/software/gettext/gettext.html
+Depends: libc6 (>= 2.44+git0+5c479454d1), libxml2 (>= 2.15.4)
+Source: gettext_1.0.bb
+Filename: libgettextlib_1.0-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 654450
+MD5Sum: 6cfdfcfeca75d7844585a37f465ea823
+SHA256sum: 7401bae018286f730fd03dc0f5204a37dc6aa52d94ddf1e379feecc2ce97156c
+
+Package: libgettextsrc
+Version: 1.0-r0
+Description: Utilities and libraries for producing multi-lingual messages
+ GNU gettext is a set of tools that provides a framework to help other
+ programs produce multi-lingual messages. These tools include a set of
+ conventions about how programs should be written to support message
+ catalogs, a directory and file naming organization for the message
+ catalogs themselves, a runtime library supporting the retrieval of
+ translated messages, and a few stand-alone programs to massage in various
+ ways the sets of translatable and already translated strings.
+Section: libs
+Priority: optional
+Maintainer: OpenBh
+License: GPL-3.0-or-later AND LGPL-2.1-or-later  
+Architecture: cortexa15hf-neon-vfpv4
+OE: gettext
+Homepage: http://www.gnu.org/software/gettext/gettext.html
+Depends: gettext (>= 1.0), libc6 (>= 2.44+git0+5c479454d1), libgettextlib (>= 1.0)
+Source: gettext_1.0.bb
+Filename: libgettextsrc_1.0-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 140194
+MD5Sum: 532b54094255f1d3c2d59eee06aea125
+SHA256sum: 5eb8f7546423309d01951a755633b933a483a60e2e1a5bd4064176a425ab2731
+
+Package: libssl4
+Version: 4.1.0-r0
+Description: Secure Socket Layer
+ Secure Socket Layer (SSL) binary and related cryptographic tools.
+Section: libs/network
+Priority: optional
+Maintainer: OpenBh
+License: Apache-2.0
+Architecture: cortexa15hf-neon-vfpv4
+OE: openssl
+Homepage: http://www.openssl.org/
+Depends: libc6 (>= 2.44+git0+34106fee69), libcrypto4 (>= 4.1.0)
+Provides: libssl
+Source: openssl_4.0.3.bb
+Filename: libssl4_4.1.0-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 446038
+MD5Sum: bf4979f7b11f5de3aa6d006b08e3cfd9
+SHA256sum: 36711368781290aa3a7fecb9d91dc268c397c1438b9ca0d3acebcb1cfc5bb552
+
+Package: libxslt
+Version: 1.1.45-r0
+Description: GNOME XSLT library
+ libxslt is the XSLT C parser and toolkit developed for the Gnome project.
+ XSLT itself is a an XML language to define transformation for XML.
+ Libxslt is based on libxml2 the XML C library developed for the GNOME
+ project. It also implements most of the EXSLT set of processor-portable
+ extensions functions and some of Saxon's evaluate and expressions
+ extensions.
+Section: libs
+Priority: optional
+Maintainer: OpenBh
+License: MIT
+Architecture: cortexa15hf-neon-vfpv4
+OE: libxslt
+Homepage: http://xmlsoft.org/XSLT/
+Depends: libc6 (>= 2.44+git0+5c479454d1), libxml2 (>= 2.15.4)
+Source: libxslt_1.1.45.bb
+Filename: libxslt_1.1.45-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 119610
+MD5Sum: 5b2c827c633d27842793ebc02672c873
+SHA256sum: cb2e46ba62bf43572d1605fdced380a240c9d114798b92c2b42a10e4b0e95ca1
+
+Package: python3-beautifulsoup4
+Version: 4.15.0-r0
+Description: Screen-scraping library
+ Screen-scraping library.
+Section: devel/python
+Priority: optional
+Maintainer: OpenBh
+License: MIT
+Architecture: cortexa15hf-neon-vfpv4
+OE: python3-beautifulsoup4
+Homepage: https://www.crummy.com/software/BeautifulSoup/bs4
+Depends: python3-core, python3-html, python3-html5lib, python3-logging, python3-lxml, python3-soupsieve
+Source: python3-beautifulsoup4_4.15.0.bb
+Filename: python3-beautifulsoup4_4.15.0-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 159992
+MD5Sum: 5876786c3d6109ad31faf0d99153b4f4
+SHA256sum: 44aca4b4f9d0e56d0819ef52c2f3cea66240bea049b8ae2e2a909f063f793065
+
+Package: python3-cssselect
+Version: 1.4.0-r0
+Description: cssselect parses CSS3 Selectors and translates them to XPath 1.0
+ cssselect parses CSS3 Selectors and translates them to XPath 1.0.
+Section: devel/python
+Priority: optional
+Maintainer: OpenBh
+License: BSD-3-Clause
+Architecture: cortexa15hf-neon-vfpv4
+OE: python3-cssselect
+Homepage: https://github.com/scrapy/cssselect
+Depends: python3-core
+Source: python3-cssselect_1.4.0.bb
+Filename: python3-cssselect_1.4.0-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 36570
+MD5Sum: ffeb75893b6135bd37159777707449ee
+SHA256sum: faa83e2c6c95a81610704f8855d780a82ba57fd14d638735f5c5955c570166f1
+
+Package: python3-html5lib
+Version: 1.1-r0
+Description: HTML parser based on the WHATWG HTML specifcation
+ HTML parser based on the WHATWG HTML specifcation.
+Section: devel/python
+Priority: optional
+Maintainer: OpenBh
+License: MIT
+Architecture: cortexa15hf-neon-vfpv4
+OE: python3-html5lib
+Homepage: https://www.openbh.net
+Depends: python3-core, python3-lxml, python3-six, python3-webencodings, python3-xml
+Source: python3-html5lib_1.1.bb
+Filename: python3-html5lib_1.1-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 210778
+MD5Sum: e0a890f497a8a1e85ea9352865f360d5
+SHA256sum: 3481d32a32d4d9b90f11895405f2aff21d09b6edb534ea86fe8c2c3dfbd268fb
+
+Package: python3-lxml
+Version: 6.1.2-r0
+Description: Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.
+ lxml is a Pythonic, mature binding for the libxml2 and libxslt libraries.
+ It provides safe and convenient access to these libraries using the
+ ElementTree API. It extends the ElementTree API significantly to offer
+ support for XPath, RelaxNG, XML Schema, XSLT, C14N and much more.
+Section: devel/python
+Priority: optional
+Maintainer: OpenBh
+License: BSD-3-Clause AND GPL-2.0-only AND MIT AND PSF-2.0
+Architecture: cortexa15hf-neon-vfpv4
+OE: python3-lxml
+Homepage: https://lxml.de/
+Depends: libc6 (>= 2.44+git0+5c479454d1), libxml2 (>= 2.15.4), libxslt (>= 1.1.45), python3-compression, python3-core, python3-cssselect
+Source: python3-lxml_6.1.2.bb
+Filename: python3-lxml_6.1.2-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 1415326
+MD5Sum: cbe5b08b6a798124c351b7a796719c5a
+SHA256sum: eb4e0afedd01e20df0be81511124fed1273cae5398e8394024193aecec9072fd
+
+Package: python3-soupsieve
+Version: 2.9.2-r0
+Description: CSS selector library for python-beautifulsoup4
+ CSS selector library for python-beautifulsoup4.
+Section: devel/python
+Priority: optional
+Maintainer: OpenBh
+License: MIT
+Architecture: cortexa15hf-neon-vfpv4
+OE: python3-soupsieve
+Homepage: https://github.com/facelessuser/soupsieve
+Depends: python3-beautifulsoup4, python3-core, python3-datetime
+Source: python3-soupsieve_2.9.2.bb
+Filename: python3-soupsieve_2.9.2-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 74008
+MD5Sum: ea825339a1aebad2cb4c60c56517abbe
+SHA256sum: 61c7f673933b835eca2dfc6c7f2c21620b31be2589b3a36a2a0601227b99f883
+
+Package: python3-webencodings
+Version: 0.5.1-r0
+Description: Character encoding aliases for legacy web content
+ Character encoding aliases for legacy web content.
+Section: devel/python
+Priority: optional
+Maintainer: OpenBh
+License: BSD-3-Clause
+Architecture: cortexa15hf-neon-vfpv4
+OE: python3-webencodings
+Homepage: https://www.openbh.net
+Depends: python3-codecs, python3-core, python3-json
+Source: python3-webencodings_0.5.1.bb
+Filename: python3-webencodings_0.5.1-r0_cortexa15hf-neon-vfpv4.ipk
+Size: 15370
+MD5Sum: 7bd3ce59be36619ec92cbce9841c4fb0
+SHA256sum: 2f1e40cb2ff26fba11ad4fdac21dba1d2e5610f9180189fd876b97c06b999595
+
